@@ -91,13 +91,35 @@
       "CN_BETA": "i7HMXohYyeAR7JFt",
       "CN": "ix1uZwfria7PY7Nl",
       "EN": "9jY3H6OqsppPLu31",
-	  "KR": "ACHtJkYzvDhCLV0x",
+	    "KR": "ACHtJkYzvDhCLV0x",
       "JP": "cQxbPQ9qwgKgXz3o",
       "TW": "xBuEcDQD3l5U19la"
     },
-	"4.7.0":{
-      "CN_BETA": "rrvmPErxyZmuxLFF"
-    }
+	  "4.7.0":{
+      "CN_BETA": "rrvmPErxyZmuxLFF",
+      "EN": "jmpyKTGE5zwaZ0O4",
+      "CN": "dT16VA12XA3cuGwy",
+      "KR": "hI690Lzzl5NoR8pv",
+      "JP": "BYf6VZR7DluwhM64",
+      "TW": "Pxk4VQxGusWDqGN5"
+    },
+    "4.8.0":{
+      "CN_BETA": "GeB7BK52MfOTPaRB",
+      "CN": "YG08qvCbLecu9DJP",
+      "EN": "YHcyljDAVMYA6tK8"
+    },
+    "4.9.0":
+    {
+      "CN_BETA": "vbyxnoQRglTHs5k3",
+	  "CN": "tAWC541FSRl5WHwq",
+	  "EN": "clEoudH0zUSDQsQa"
+    },
+	"7.0.0":
+	{
+	  "CN_BETA": "16GGbZwdL1j2dpTJ",
+	  "CN": "5gzSUOFaooIZ6Qmd",
+	  "EN": "O7flkAzXnuVnBmYk"
+	}
   },
   "signKey":
   {
@@ -106,11 +128,11 @@
   },
   "currentVersion":
   {
-    "EN": "4.6.0",
-    "CN": "4.6.0",
-    "CN_BETA": "4.7.0",
-    "JP": "4.6.0",
-    "KR": "4.6.0",
-    "TW": "4.6.0"
+    "EN": "7.0.0",
+    "CN": "7.0.0",
+    "CN_BETA": "7.1.0",
+    "JP": "7.0.0",
+    "KR": "7.0.0",
+    "TW": "7.0.0"
   }
 }
